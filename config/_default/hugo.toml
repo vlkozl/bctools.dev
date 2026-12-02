@@ -4,9 +4,10 @@ languageCode = 'en-US'
 defaultContentLanguage = 'en'
 theme = 'enchanted-lowkey'
 title = 'Tools for Business Central'
-enableRobotsTXT = true
+enableRobotsTXT = false
 summaryLength = 15
 pagination.pagerSize = 5
+
 
 [markup]
   [markup.highlight]

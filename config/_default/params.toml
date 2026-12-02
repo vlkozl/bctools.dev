@@ -6,7 +6,7 @@ isSinglePage = true
 description = "Welcomem to BC Tools!"
 
 # Header Configuration
-avatar = "img/profile-picture.jpg"
+avatar = "img/bctoolsdev.jpg"
 
 #favicon
 favicon = "icons/favicon.ico"

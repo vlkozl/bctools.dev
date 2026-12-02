@@ -8,7 +8,7 @@
     other = 'Summary'
 
 [estimatedReadingTime]
-    other = 'Estimated reading time: %d minutes'
+    other = ''  # empty hides reading time on posts
 
 [404_title]
     other = 'Page not found'

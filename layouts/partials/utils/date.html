@@ -1,0 +1,4 @@
+{{- /* Override of theme utils/date: fixed "2 January 2006" format. baseof.html still turns recent dates into "3 days ago" in the browser. */ -}}
+<time datetime="{{ .Format "2006-01-02T15:04:05Z07:00" }}" title="{{ time.Format ":date_full" . }}, {{ time.Format ":time_short" . }}">
+  {{- .Format "2 January 2006" -}}
+</time>

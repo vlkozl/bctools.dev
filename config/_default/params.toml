@@ -3,7 +3,10 @@ isSinglePage = true
 
 
 # Meta Config
-description = "Welcomem to BC Tools!"
+description = "Tools and extensions for Microsoft Dynamics 365 Business Central developers and consultants."
+author = "Vladimir Kozlov"
+# Default image for link previews (Open Graph / Twitter cards); served from static/
+images = ["img/bctoolsdev.png"]
 
 # Header Configuration
 avatar = "img/bctoolsdev.png"
@@ -12,18 +15,17 @@ avatar = "img/bctoolsdev.png"
 favicon = "icons/favicon.ico"
 
 # disqus is a comment system. see https://disqus.com
-disqusShortname = ""
-
-[emoji]
-enableEmoji = true
+# Configure it in hugo.toml, not here:
+# [services.disqus]
+#   shortname = ""
 
 # giscus is a comment system based on GitHub Discussions. see https://giscus.app
-[giscus]       
-    enable = false
-    repo = ""
-    repoId = ""
-    category = "Announcements"
-    categoryId = ""
+# [giscus]       
+#     enable = false
+#     repo = ""
+#     repoId = ""
+#     category = "Announcements"
+#     categoryId = ""
     # mapping = "pathname"  # comment value is the default value
     # strict = 0
     # reactionsEnabled = 1

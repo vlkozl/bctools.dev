@@ -15,6 +15,10 @@
 <link rel="apple-touch-icon" sizes="180x180" href="{{ "apple-touch-icon.png" | relURL }}" />
 <link rel="manifest" href="{{ "site.webmanifest" | relURL }}" />
 
+{{ partial "opengraph.html" . }}
+{{ partial "twitter_cards.html" . }}
+{{ partial "schema.html" . }}
+
 {{ partial "google_analytics.html" . }}
 
 <script>

@@ -1,13 +1,29 @@
 baseURL = 'https://vlkozl.github.io'
 copyright = "{year}" # To make 2007 - 2022. Just add before {year} example: 2007 - {year}
-languageCode = 'en-US'
 defaultContentLanguage = 'en'
 theme = 'enchanted-lowkey'
 title = 'Tools for Business Central'
+locale = 'en-US'
+timeZone = 'Europe/Berlin'
+enableEmoji = true
+enableGitInfo = true
 enableRobotsTXT = false
 summaryLength = 15
 pagination.pagerSize = 5
+disableKinds = ['taxonomy', 'term']
 
+[frontmatter]
+  lastmod = [':git', 'lastmod', ':fileModTime', 'date']
+
+# Uncomment and set a real measurement ID to enable Google Analytics.
+# [services.googleAnalytics]
+#   id = 'G-XXXXXXXXXX'
+
+[services.rss]
+  limit = 20
+
+[minify]
+  minifyOutput = true
 
 [markup]
   [markup.highlight]
@@ -24,3 +40,7 @@ pagination.pagerSize = 5
     noHl = false
     style = 'dracula'
     tabWidth = 4
+
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 3

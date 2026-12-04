@@ -1,0 +1,38 @@
+{
+	// See https://go.microsoft.com/fwlink/?LinkId=733558
+	// for the documentation about the tasks.json format
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "echo",
+			"type": "shell",
+			"command": "echo Hello",
+			"problemMatcher": []
+		},
+		{
+			"label": "Dev Server",
+			"type": "shell",
+			"command": "hugo server --buildDrafts"
+		},
+		{
+			// Creates content/updates/YYYY-MM-DD-<slug>.md from archetypes/updates.md and opens it.
+			"label": "New update post",
+			"type": "shell",
+			"command": "$env:HUGO_POSTTITLE = $env:HUGO_POSTTITLE.Trim(); $n = ($env:HUGO_POSTTITLE.ToLower() -replace '[^a-z0-9]+', '-').Trim('-'); if (-not $n) { throw 'Post name must contain letters or digits.' }; $f = \"updates/$(Get-Date -Format yyyy-MM-dd)-$n.md\"; hugo new content $f; if ($LASTEXITCODE -eq 0) { code -r \"content/$f\" }",
+			"options": {
+				"shell": { "executable": "powershell.exe", "args": ["-NoProfile", "-Command"] },
+				// Read by archetypes/updates.md as the post title.
+				"env": { "HUGO_POSTTITLE": "${input:postName}" }
+			},
+			"presentation": { "reveal": "always", "panel": "shared" },
+			"problemMatcher": []
+		}
+	],
+	"inputs": [
+		{
+			"id": "postName",
+			"type": "promptString",
+			"description": "Post name (becomes the file name and URL, e.g. 'BCData 1.2 released')"
+		}
+	]
+}

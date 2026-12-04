@@ -10,7 +10,6 @@ enableGitInfo = true
 enableRobotsTXT = false
 summaryLength = 15
 pagination.pagerSize = 5
-disableKinds = ['taxonomy', 'term']
 
 [frontmatter]
   lastmod = [':git', 'lastmod', ':fileModTime', 'date']

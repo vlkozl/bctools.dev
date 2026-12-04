@@ -1,0 +1,14 @@
+{{/* Site override of the theme's comments partial.
+     Comments appear on regular pages in the sections listed in params giscus.sections.
+     A page can override that with `comments: true` or `comments: false` in its front matter. */}}
+{{- $show := and .IsPage (in (site.Params.giscus.sections | default slice) .Section) -}}
+{{- with .Params.comments }}{{ $show = . }}{{ end -}}
+{{- if eq .Params.comments false }}{{ $show = false }}{{ end -}}
+{{- if $show }}
+  {{- if site.Params.giscus.enable }}
+    {{ partial "single/comments/giscus" . }}
+  {{- end }}
+  {{- if site.Config.Services.Disqus.Shortname }}
+    {{ partial "single/comments/disqus" . }}
+  {{- end }}
+{{- end }}

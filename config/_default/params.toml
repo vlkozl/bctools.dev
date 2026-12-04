@@ -19,18 +19,24 @@ favicon = "icons/favicon.ico"
 # [services.disqus]
 #   shortname = ""
 
-# giscus is a comment system based on GitHub Discussions. see https://giscus.app
-# [giscus]       
-#     enable = false
-#     repo = ""
-#     repoId = ""
-#     category = "Announcements"
-#     categoryId = ""
-    # mapping = "pathname"  # comment value is the default value
-    # strict = 0
-    # reactionsEnabled = 1
-    # emitMetadata = 0
-    # inputPosition = "top"
-    # theme = "light"
-    # lang = "zh-CN"
-    # lazyLoading = true
+# giscus: comments stored in GitHub Discussions of vlkozl/bctools.dev. see https://giscus.app
+# The giscus GitHub App must be installed on the repository.
+# Comments appear on pages in the sections below; set `comments: true/false` in a page's front matter to override.
+[giscus]
+  enable = true
+  sections = ["projects", "updates"]
+  repo = "vlkozl/bctools.dev"
+  repoId = "R_kgDOPQv3Fw"
+  category = "Announcements"
+  categoryId = "DIC_kwDOPQv3F84DMq3e"
+  mapping = "pathname"
+  strict = "0"
+  reactionsEnabled = "1"
+  emitMetadata = "0"
+  inputPosition = "top"
+  lang = "en"
+  lazyLoading = true
+  # Used instead of "theme": the site override in layouts/partials/single/comments/giscus.html
+  # switches between these with the site's light/dark toggle.
+  lightTheme = "light"
+  darkTheme = "transparent_dark"

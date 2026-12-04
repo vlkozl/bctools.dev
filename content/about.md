@@ -1,6 +1,6 @@
 ---
 title: "About"
-header: "About me"
+header: "About"
 date: "2025-08-01"
 ---
 
